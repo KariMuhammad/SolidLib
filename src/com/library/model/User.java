@@ -1,14 +1,16 @@
+package com.library.model;
+
 public class User {
     private String name;
-    private boolean isPremium;
+    private boolean premium;
 
     public User(String name) {
-        this.name = name;
+        this(name, false);
     }
 
-    public User(String name, boolean isPremium) {
-        this.isPremium = isPremium;
+    public User(String name, boolean premium) {
         this.name = name;
+        this.premium = premium;
     }
 
     public String getName() {
@@ -16,7 +18,7 @@ public class User {
     }
 
     public boolean isPremium() {
-        return isPremium;
+        return premium;
     }
 
     public void setName(String name) {
@@ -24,6 +26,6 @@ public class User {
     }
 
     public void setPremium(boolean premium) {
-        isPremium = premium;
+        this.premium = premium;
     }
 }
